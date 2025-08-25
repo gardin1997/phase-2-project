@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "Ballon de foot",
+      "price": 20
+    },
+    {
+      "id": "2",
+      "name": "Chaussures de sport",
+      "price": 50
+    },
+    {
+      "id": "3",
+      "name": "Gants de boxe",
+      "price": 35
+    },
+    {
+      "id": "95e8",
+      "name": "creatine mono hydrate",
+      "price": 40
+    },
+    {
+      "id": "976d",
+      "name": "creatine mono hydrate",
+      "price": 40
+    }
+  ]
+}
